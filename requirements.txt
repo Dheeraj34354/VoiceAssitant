@@ -1,3 +1,2 @@
-speechrecognition
+SpeechRecognition
 pyttsx3
-pyaudio
